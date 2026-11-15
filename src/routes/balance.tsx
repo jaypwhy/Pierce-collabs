@@ -98,6 +98,12 @@ function BalancePage() {
           >
             Press Pay Btn
           </Link>
+          <Link
+            to="/network"
+            className="text-sm font-medium text-slate-600 underline-offset-4 hover:text-slate-900 hover:underline"
+          >
+            Network
+          </Link>
         </div>
       </header>
 

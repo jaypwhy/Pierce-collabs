@@ -10,6 +10,7 @@ const nav = [
   { to: "/sip-drip", label: "Sip Drip" },
   { to: "/press-pay", label: "Press Pay Btn" },
   { to: "/balance", label: "Balance" },
+  { to: "/network", label: "Network" },
 ] as const;
 
 const cards = [

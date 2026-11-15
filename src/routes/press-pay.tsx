@@ -149,6 +149,7 @@ function PressPayPage() {
             Press Pay Btn
           </Link>
           <Link to="/balance">Balance</Link>
+          <Link to="/network">Network</Link>
         </nav>
       </header>
 

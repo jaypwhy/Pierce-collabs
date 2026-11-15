@@ -185,6 +185,12 @@ function ArtPage() {
           >
             Press Pay Btn
           </Link>
+          <Link
+            to="/network"
+            className="text-sm font-medium text-slate-600 underline-offset-4 hover:text-slate-900 hover:underline"
+          >
+            Network
+          </Link>
           <span className="rounded-full border border-amber-300 bg-amber-50 px-3 py-1 text-xs font-medium text-amber-800">
             UPayU Bridge · live
           </span>
